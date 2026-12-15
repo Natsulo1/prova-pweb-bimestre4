@@ -5,15 +5,16 @@ let lista = []
 let preco = 10
 function gerarCodigoSKU() {
     let SKU = ""
-    for (let i = 0; i < 4; i++) {
-        SKU += alfabeto[Math.floor(Math.random() * alfabeto.length)]
+    for (let i = 0; i < 3; i++) {
+        SKU += alfabeto[Math.floor(Math.random() * alfabeto.length)].toUpperCase()
     }
-    for (let i = 0; i <= 4; i++) {
+    SKU += "-"
+    for (let i = 0; i <= 3; i++) {
         let numero = Math.floor(Math.random() * 10)
         SKU += numero
     }
     return SKU
 }
 button.addEventListener("click", () => {
-    console.log(gerarCodigoSKU())
+    alert("ewe")
 })
