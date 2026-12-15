@@ -1,18 +1,17 @@
 <html lang="pt-br">
 
-   <head> 
-   <meta charset="UTF-8">
-   <meta name="viewport"
-   content="width=device-widht,initial-scale=1.0">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-widht,initial-scale=1.0">
 
-   <title>Cadastro de Produtos</title>
-   <link rel="stylesheet"
-   href="style.css">
- </head>
-    <body>
-        <button>ewe</button>
-        <script src="script.js"></script>
-    </body>
+    <title>Cadastro de Produtos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <script src="script.js"></script>
+</body>
 
 </html>
 
@@ -21,16 +20,26 @@
     <h1>Cadastro de Produtos</h1>
     <p>preencha os dados do produto abaixo
     </p>
-      <p id="chicletinho"></p>  
+    <p id="chicletinho"></p>
     <form id="formProduto" novalidate>
-   
-
+        <div class="campo"></div>
+        <label for="nome">Nome do Produto</label>
+        <input type="text" id="nome" name="nome" minlength="3" required>
     </form>
+    <span class="erro" id="erroNome"></span>
+    <div class="campo">
+        <label for="preco">Preço(R$)</label>
+    </div>
+    <input type="number" id="preco" name="preco" step="0.001" required>
 
+
+
+
+    >
     <script src="script.js"></script>
 
- 
+
 
 </body>
-</html>
 
+</html>
