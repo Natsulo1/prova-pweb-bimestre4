@@ -4,7 +4,7 @@ const chiclete = document.querySelector("#chicletinho")
 const alfabeto = ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m" ,"n" ,"o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
 let lista = []
 let preco = 10
-function gerarCodigoSKU(item) {
+function gerarCodigoSKU() {
     let SKU = ""
     for (let i = 0; i < 4; i++) {
         SKU += alfabeto[Math.floor(Math.random() * alfabeto.length)]
@@ -16,6 +16,6 @@ function gerarCodigoSKU(item) {
     return SKU
 }
 button.addEventListener("click", () => {
-    chiclete.textContent = gerarCodigoSKU
+    chiclete.textContent = gerarCodigoSKU()
     console.log(SKU)
 })
