@@ -1,5 +1,8 @@
 const button = document.querySelector("button")
-const chiclete = document.getElementById("#chicletinho")
+const nome = document.querySelector("#nome")
+const preco = document.querySelector("#preco")
+const quantidade = document.querySelector("#quantidade")
+const resposta = document.querySelector("#mensagem")
 const alfabeto = ["a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m" ,"n" ,"o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z"]
 let lista = []
 let preco = 10
@@ -15,6 +18,18 @@ function gerarCodigoSKU() {
     }
     return SKU
 }
-button.addEventListener("click", () => {
-    alert("ewe")
+button.addEventListener("click", event => {
+    event.preventDefault()
+    if (nome.value == "") {
+        nome.style.backgroundColor = "rgba(200, 0, 0, 0.84)"
+    }
+    else if (preco.value == "0") {
+        preco.style.backgroundColor = "rgba(200, 0, 0, 0.84)"
+    }
+    else if (quantidade.value = "0") {
+        quantidade.style.backgroundColor = "rgba(200, 0, 0, 0.84)"
+    }
+    else {
+        resposta.textContent = "cadastro realizado com sucesso"
+    }
 })
