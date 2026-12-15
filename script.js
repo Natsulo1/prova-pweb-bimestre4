@@ -1,8 +1,3 @@
-<html lang="pt-br">
-    <head>
-
-    </head>
-    <body>
-        
-    </body>
-</html>
+const body = document.body
+const button = document.querySelector("button")
+button.addEventListener("click", () => alert("owo"))
