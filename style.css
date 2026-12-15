@@ -12,11 +12,12 @@ button {
 }
 .campo {
     margin-top: 20px;
+    cursor: pointer;
 }
 #formProduto {
     background-color: aquamarine;
     border-radius: 20px;
     display: flex;
     justify-content: center;
-    align-items: center;
+    flex-wrap: wrap;
 }
