@@ -6,5 +6,7 @@ body {
 }
 button {
     color: black;
-    background-color:rgb(247, 85, 85)
+    background-color:rgb(247, 85, 85);
+    border-radius: 10px;
+    border: 0px;
 }

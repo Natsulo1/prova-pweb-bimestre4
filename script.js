@@ -15,6 +15,6 @@ function gerarCodigoSKU() {
     return SKU
 }
 button.addEventListener("click", () => {
-    chiclete.value = gerarCodigoSKU()
+    chiclete.textContent = gerarCodigoSKU()
     console.log(SKU)
 })
